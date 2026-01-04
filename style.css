@@ -1,0 +1,10 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.github {
+    font-size: 46px;
+    color:blueviolet;
+    text-align: center;
+    text-shadow: 1px 1px 6px black;
+}
