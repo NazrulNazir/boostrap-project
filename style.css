@@ -1,10 +1,65 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0 40px;
 }
 
 .github {
     font-size: 46px;
     color:blueviolet;
+    background: #ecf0f1;
     text-align: center;
+    padding: 20px 0;
     text-shadow: 1px 1px 6px black;
+}
+
+.paragraph {
+    background: #ecf0f1;
+    padding: 20px 10px;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ecf0f1;
+    padding: 30px 0;
+    gap: 20px;
+}
+
+.flex-property {
+    /* background: #ecf0f1; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+}
+
+.one {
+    background-color: blueviolet;
+    color: white;
+}
+.two {
+    background-color: blue;
+    color: white;
+}
+.three {
+    background-color: #87CEEB;
+}
+.four {
+    background-color: green;
+    color: white;
+}
+.five {
+    background-color: Yellow;
+    /* color: white; */
+}
+.six {
+    background-color: orange;
+    /* color: white; */
+}
+.seven {
+    background-color: red;
+    color: white;
 }
